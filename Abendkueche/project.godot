@@ -1,0 +1,14 @@
+config_version=5
+[application]
+config/name="Glühwürmchenküche"
+run/main_scene="res://stube.tscn"
+[display]
+window/size/viewport_width=1536
+window/size/viewport_height=1024
+window/size/window_width_override=1080
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0

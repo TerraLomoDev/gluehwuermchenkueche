@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/README.md
+!/Spielhilfe.md
+!/Spielen.cmd
+!/Hausbeet.png
+!/Angelspiel.png
+!/Abendkueche/
+/Abendkueche/.godot/
+/Abendkueche/.test*
+/Abendkueche/**/metadata.json
+*.log
+*.tmp
+.env*
+*.key
+*.pem
+export_credentials.cfg
